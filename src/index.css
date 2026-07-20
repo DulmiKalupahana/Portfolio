@@ -1,40 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-
-/* index.css එකේ මෙහෙම දාන්න */
-body {
-  background-color: #0B1120;
-  color: white;
+@layer base {
+  body {
+    @apply bg-[#070B14] text-slate-200 antialiased;
+    font-family: 'Inter', sans-serif;
+  }
 }
 
-/* --- Custom Scrollbar Styling --- */
-
-/* Scrollbar  */
-::-webkit-scrollbar {
-  width: 8px;
+/* Subtle Grid Background (kept as a fallback utility class if needed elsewhere) */
+.bg-grid {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(255, 178, 56, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 178, 56, 0.05) 1px, transparent 1px);
 }
 
-/* Scrollbar Track */
-::-webkit-scrollbar-track {
-  background: #000000; 
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
 }
 
-/* Scrollbar Thumb  */
-::-webkit-scrollbar-thumb {
-  background-color: #0077B6;
-  border-radius: 20px;
-  border: 2px solid #000000;
-}
-
-/* Mouse  */
-::-webkit-scrollbar-thumb:hover {
-  background-color: #00B4D8;
-}
-
-/* Firefox */
-* {
-  scrollbar-width: thin;
-  scrollbar-color: #0077B6 #000000;
+.font-display {
+  font-family: 'Space Grotesk', sans-serif;
 }
