@@ -5,7 +5,7 @@ import medicineImg from "../assets/medicine.png";
 import shopImg from "../assets/petShop.png";
 import habitImg from "../assets/habit.png";
 import routeImg from "../assets/RouteX.png";
-import farmImg from "../assets/farm.png";
+import farmImg from "../assets/Farm.png";
 import medizenImg from "../assets/medizen.png";
 
 function Projects() {

@@ -4,7 +4,7 @@ import Projects from "../sections/Projects";
 
 // Import the exact asset names used by the project
 import routeImg from "../assets/RouteX.png";
-import farmImg from "../assets/farm.png";
+import farmImg from "../assets/Farm.png";
 import habitImg from "../assets/habit.png";
 import medicineImg from "../assets/medicine.png";
 import medizenImg from "../assets/medizen.png";
