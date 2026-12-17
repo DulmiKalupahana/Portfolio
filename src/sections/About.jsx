@@ -13,17 +13,27 @@ function About() {
     {
       category: "Programming Languages",
       icon: <Code2 size={22} className="text-[#3E7BFA]" />,
-      skills: ["Java", "Python", "C++", "JavaScript", "C", "PHP", "Kotlin"],
+      skills: ["JavaScript", "Java", "Python", "C++", "C", "PHP"],
     },
     {
-      category: "Web & Mobile Dev",
+      category: "Frontend Development",
       icon: <MonitorSmartphone size={22} className="text-[#3E7BFA]" />,
-      skills: ["HTML", "CSS", "Tailwind CSS", "React", "Kotlin", "Android Studio"],
+      skills: ["HTML", "CSS", "Tailwind CSS", "React.js", "React Native"],
     },
     {
-      category: "Databases & Tools",
+      category: "Backend Development",
       icon: <DatabaseZap size={22} className="text-[#3E7BFA]" />,
-      skills: ["MySQL", "MongoDB", "Git", "GitHub", "Figma", "VS Code", "Eclipse"],
+      skills: ["Node.js", "Express.js", "REST APIs", "Microservices", "API Gateway"],
+    },
+    {
+      category: "Databases",
+      icon: <DatabaseZap size={22} className="text-[#3E7BFA]" />,
+      skills: ["MySQL", "MongoDB"],
+    },
+    {
+      category: "Tools & Technologies",
+      icon: <Code2 size={22} className="text-[#3E7BFA]" />,
+      skills: ["Git", "GitHub", "VS Code", "Eclipse", "Postman", "Figma", "Docker", "Kubernetes"],
     },
   ];
 

@@ -27,8 +27,6 @@ function Hero() {
     return () => clearInterval(interval);
   }, []);
 
-  const tags = ["MERN", "Docker", "Kubernetes", "RabbitMQ"];
-
   return (
     <section
       id="hero"
@@ -74,18 +72,6 @@ function Hero() {
             Software Engineering undergraduate building full-stack systems —
             from React interfaces down to the message queues that connect them.
           </motion.p>
-
-          {/* stack tags — small nodes echoing the circuit background */}
-          <motion.div variants={fadeInUp} className="flex flex-wrap items-center gap-3 mt-2 mb-10">
-            {tags.map((t) => (
-              <span
-                key={t}
-                className="px-4 py-2 text-[11px] font-mono tracking-wide text-[#3E7BFA] border border-[#3E7BFA]/30 bg-[#3E7BFA]/[0.06] rounded-full whitespace-nowrap leading-none"
-              >
-                {t}
-              </span>
-            ))}
-          </motion.div>
 
           {/* BUTTONS */}
           <motion.div
