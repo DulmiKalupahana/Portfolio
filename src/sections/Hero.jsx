@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import profile from "../assets/profile.jpg";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+// eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion";
 // CircuitBackground is rendered once, globally, in App.jsx — not imported here.
 
